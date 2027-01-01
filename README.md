@@ -8,6 +8,19 @@ I'm a Master of Data Science student at the University of Guelph (expected Septe
 
 ---
 
+## 💼 Experience
+
+### Junior Data Analyst, MAS Solution
+Ahmedabad, Gujarat | February 2024 – August 2025
+
+- Developed and maintained Tableau dashboards for service call completion and equipment certifications, reducing reporting errors by 25%
+- Monitored Order-to-Cash (OTC) activities and tracked KPIs such as on-time in-full (OTIF) and service levels for key clients, improving on-time certificate delivery by 20%
+- Analyzed customer and service data to identify trends in incomplete service calls, enabling proactive operational improvements that increased completion rates by 18%
+- Collaborated with cross-functional teams to streamline reporting processes, cutting report generation time by 30%
+- Supported automation initiatives in certificate issuance, reducing manual intervention by 40% and enhancing team efficiency
+
+---
+
 ## 🛠️ Languages and tools
 
 - **Programming languages:** Python, R, SQL (SQL Server)
