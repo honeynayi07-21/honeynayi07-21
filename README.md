@@ -13,7 +13,7 @@ I'm a Master of Data Science student at the University of Guelph (expected Septe
 - **Programming languages:** Python, R, SQL (SQL Server)
 - **Data analysis and visualization:**
   - **Libraries:** pandas, NumPy, Matplotlib, seaborn, statsmodels, ggplot2, tidyverse
-  - **Dashboards:** R Shiny (team project)
+  - **Dashboards:** PowerBI, Tableau, R Shiny 
 - **Machine learning:** scikit-learn
 - **Big data:** PySpark
 - **Tools:** Git, Jupyter, VS Code
