@@ -35,7 +35,7 @@ Train, validation and test splits, leakage-free preprocessing and error analysis
 
 ## 🌟 Featured projects
 
-### 🏠 House price prediction
+### 🏠 [House price prediction](https://github.com/honeynayi07-21/house-price-prediction)
 
 **Stack:** Python | pandas | scikit-learn | seaborn  
 **Key methods:** Gradient boosting | Hyperparameter tuning | Error analysis
@@ -46,7 +46,7 @@ Predicting Ames home prices and comparing three models.
 - Wrote the boosting loop by hand and checked it against scikit-learn
 - Examined which kinds of sales are hardest to predict
 
-### 🚗 Motor insurance claim frequency
+### 🚗 [Motor insurance claim frequency](https://github.com/honeynayi07-21/motor-insurance-claim-frequency)
 
 **Stack:** Python | pandas | statsmodels | Matplotlib  
 **Key methods:** Poisson GLM | Splines | Calibration
