@@ -22,17 +22,14 @@ I'm a Master of Data Science student at the University of Guelph (expected Septe
 
 ## 🎯 Skills
 
-**Statistical modelling**
+**Statistical modelling:**
 Poisson GLMs, regression splines, model diagnostics and calibration checks.
 
-**Machine learning**
+**Machine learning:**
 Linear regression, decision trees and gradient boosting, tuned on validation data.
 
-**Careful evaluation**
+**Careful evaluation:**
 Train, validation and test splits, leakage-free preprocessing and error analysis.
-
-**SQL**
-Joins, subqueries, CTEs and window functions.
 
 ---
 
